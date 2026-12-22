@@ -1,10 +1,10 @@
-# Keel
+# BlueSoil Business (formerly Keel)
 
-Keel runs your whole business from one place on your own computer: customers and pipeline (CRM), sales and
+BlueSoil Business runs your whole business from one place on your own computer: customers and pipeline (CRM), sales and
 invoicing, purchasing, inventory, projects, and books that update themselves — in one app. There's no
 account, no cloud and no tracking. Your data stays on your computer.
 
-> **Keel is a planning and bookkeeping aid, not accounting, tax or legal advice.** Check anything important
+> **BlueSoil Business is a planning and bookkeeping aid, not accounting, tax or legal advice.** Check anything important
 > with a qualified professional before relying on it.
 
 ## Download
@@ -18,43 +18,38 @@ Open **[Releases](../../releases/latest)** and download the file for your comput
 
 ## Install on a Mac
 
-1. Double-click the downloaded zip. It becomes **Keel**.
-2. Drag **Keel** into your **Applications** folder.
-3. Open Keel. The first time, macOS says it can't check Keel for malicious software (Keel isn't
-   registered with Apple yet). Click **Done**, not Move to Trash.
-4. Open **System Settings → Privacy & Security**, scroll down, and next to *"Keel" was blocked* click
-   **Open Anyway**. Confirm with your password or Touch ID, then click **Open**.
-
-You only do this once. Keel opens normally after that, and updates install themselves.
+1. Double-click the downloaded zip.
+2. Drag the app (its file is still named **Keel**) into your **Applications** folder.
+3. Open it. It is signed and checked by Apple; if macOS asks whether to open an app from the internet, click **Open**.
 
 ## Install on Windows
 
 1. Run `Keel-Setup-<version>.exe`.
-2. Windows may show **"Windows protected your PC"** (Keel isn't signed yet). Click **More info → Run anyway**.
-3. Follow the installer. Keel appears in the Start menu.
+2. Windows may show **"Windows protected your PC"** (BlueSoil Business isn't signed yet). Click **More info → Run anyway**.
+3. Follow the installer. BlueSoil Business appears in the Start menu.
 
 ## Getting started
 
-- Start in **Sample Co.** — the made-up Beacon Supply Co., every page filled in, so you can see what Keel
+- Start in **Sample Co.** — the made-up Beacon Supply Co., every page filled in, so you can see what BlueSoil Business
   does.
 - Switch to **My Company** when you're ready. It starts empty and is yours alone. Reset the sample any time
   in Settings.
 
 ## Updates
 
-Keel checks this page once a day — its only connection to the internet. When there's a new version it shows
-**"Keel x.y.z is available"**. Click **Install and restart**. Your data isn't touched. You can turn this
+BlueSoil Business checks this page once a day — its only connection to the internet. When there's a new version it shows
+**"BlueSoil Business x.y.z is available"**. Click **Install and restart**. Your data isn't touched. You can turn this
 off in **Settings → Updates**.
 
 ## Your data
 
 | | Mac | Windows |
 |---|---|---|
-| Keel's data | `~/Keel/Data` (or `~/Library/Application Support/Keel`) | `%APPDATA%\Keel` |
+| BlueSoil Business's data | `~/Keel/Data` (or `~/Library/Application Support/Keel`) | `%APPDATA%\Keel` |
 
-Export a full copy any time from **Settings → Data → Export**. To remove Keel, delete the app (Mac) or
+Export a full copy any time from **Settings → Data → Export**. To remove BlueSoil Business, delete the app (Mac) or
 uninstall it (Windows). Your data folder stays until you delete it.
 
 ## Questions or problems
 
-Ask the person who sent you this link.
+Email ken@williamandsimon.com. Please don't send business records.
