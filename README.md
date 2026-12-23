@@ -13,13 +13,13 @@ Open **[Releases](../../releases/latest)** and download the file for your comput
 
 | Computer | File |
 |---|---|
-| Mac (Apple silicon or Intel, macOS 11 or later) | `Keel-<version>-mac.zip` |
+| Mac (Apple silicon or Intel, macOS 11 or later) | `BlueSoil-Business-Mac.zip` |
 | Windows 10 or 11 | `Keel-Setup-<version>.exe` |
 
 ## Install on a Mac
 
 1. Double-click the downloaded zip.
-2. Drag the app (its file is still named **Keel**) into your **Applications** folder.
+2. Drag **BlueSoil Business** into your **Applications** folder. Already have the old app, called **Keel**? Quit it and move it to the Trash first. Your data stays.
 3. Open it. It is signed and checked by Apple; if macOS asks whether to open an app from the internet, click **Open**.
 
 ## Install on Windows
